@@ -110,7 +110,7 @@ Use the model paths, configuration files, and runtime settings required by the s
 - Skip-layer configurations may not transfer equally well across tasks.
 - Token-level outputs may diverge under BF16 inference; matching final answers alone does not establish token-level losslessness.
 - Performance depends on the model, hardware, and evaluation setup.
-- This project is an adaptation and is not claimed to be a byte-for-byte reproduction of the official SWIFT implementation.
+- This project is an adaptation and is not claimed to be a byte-for-byte reproduction of the official ssd implementation.
 
 ## Acknowledgements
 
